@@ -1,0 +1,152 @@
+[
+  {
+    "question": "O que é saúde mental?",
+    "options": [
+      "A ausência de doenças físicas",
+      "Um estado de bem-estar emocional, psicológico e social",
+      "Ser feliz o tempo todo",
+      "Ter boa forma física"
+    ],
+    "correctAnswer": "Um estado de bem-estar emocional, psicológico e social"
+  },
+  {
+    "question": "Qual destas é uma prática comum para cuidar da saúde mental?",
+    "options": [
+      "Meditar regularmente",
+      "Evitar qualquer interação social",
+      "Dormir menos para ser mais produtivo",
+      "Ignorar emoções negativas"
+    ],
+    "correctAnswer": "Meditar regularmente"
+  },
+  {
+    "question": "Qual dos seguintes é um transtorno de saúde mental?",
+    "options": [
+      "Diabetes",
+      "Ansiedade generalizada",
+      "Hipertensão",
+      "Gripe"
+    ],
+    "correctAnswer": "Ansiedade generalizada"
+  },
+  {
+    "question": "Qual é um sinal comum de depressão?",
+    "options": [
+      "Aumento de energia repentino",
+      "Perda de interesse em atividades que antes eram prazerosas",
+      "Apetite aumentado de forma saudável",
+      "Sentir-se animado todos os dias"
+    ],
+    "correctAnswer": "Perda de interesse em atividades que antes eram prazerosas"
+  },
+  {
+    "question": "O que significa o termo 'burnout'?",
+    "options": [
+      "Fadiga extrema causada por excesso de trabalho",
+      "Ficar fisicamente queimado",
+      "Estar sempre motivado",
+      "Desinteresse por tecnologia"
+    ],
+    "correctAnswer": "Fadiga extrema causada por excesso de trabalho"
+  },
+  {
+    "question": "Qual é a importância do sono para a saúde mental?",
+    "options": [
+      "Ajuda a regular emoções e melhorar a memória",
+      "Não tem impacto significativo",
+      "Apenas ajuda no ganho de massa muscular",
+      "Evita o envelhecimento precoce"
+    ],
+    "correctAnswer": "Ajuda a regular emoções e melhorar a memória"
+  },
+  {
+    "question": "O que é ansiedade?",
+    "options": [
+      "Um sentimento normal de preocupação ou medo em certas situações",
+      "Apenas uma invenção da mídia",
+      "Um tipo de dor física intensa",
+      "Uma doença contagiosa"
+    ],
+    "correctAnswer": "Um sentimento normal de preocupação ou medo em certas situações"
+  },
+  {
+    "question": "Qual é uma forma saudável de lidar com o estresse?",
+    "options": [
+      "Praticar exercícios físicos",
+      "Ignorar totalmente os problemas",
+      "Consumir álcool em excesso",
+      "Dormir durante todo o dia"
+    ],
+    "correctAnswer": "Praticar exercícios físicos"
+  },
+  {
+    "question": "Qual profissional é especializado em prescrever medicamentos para saúde mental?",
+    "options": [
+      "Psicólogo",
+      "Psiquiatra",
+      "Terapeuta ocupacional",
+      "Fisioterapeuta"
+    ],
+    "correctAnswer": "Psiquiatra"
+  },
+  {
+    "question": "Qual destas não é uma prática saudável para manter o equilíbrio mental?",
+    "options": [
+      "Manter conexões sociais",
+      "Ter momentos de lazer",
+      "Trabalhar sem pausas por longos períodos",
+      "Praticar hobbies"
+    ],
+    "correctAnswer": "Trabalhar sem pausas por longos períodos"
+  },
+  {
+    "question": "Qual é um sintoma comum de transtorno de pânico?",
+    "options": [
+      "Sensação súbita de medo intenso sem causa aparente",
+      "Sono excessivo e contínuo",
+      "Apetite aumentado",
+      "Vontade constante de rir"
+    ],
+    "correctAnswer": "Sensação súbita de medo intenso sem causa aparente"
+  },
+  {
+    "question": "O que significa 'resiliência emocional'?",
+    "options": [
+      "Capacidade de evitar problemas",
+      "Capacidade de se recuperar de situações difíceis",
+      "Nunca sentir tristeza",
+      "Manter-se isolado para evitar conflitos"
+    ],
+    "correctAnswer": "Capacidade de se recuperar de situações difíceis"
+  },
+  {
+    "question": "Qual é um exemplo de autocuidado mental?",
+    "options": [
+      "Estabelecer limites saudáveis",
+      "Trabalhar até a exaustão",
+      "Evitar falar sobre sentimentos",
+      "Isolar-se socialmente"
+    ],
+    "correctAnswer": "Estabelecer limites saudáveis"
+  },
+  {
+    "question": "Qual destes hábitos pode prejudicar a saúde mental?",
+    "options": [
+      "Sono insuficiente",
+      "Alimentação equilibrada",
+      "Praticar esportes",
+      "Meditar"
+    ],
+    "correctAnswer": "Sono insuficiente"
+  },
+  {
+    "question": "Qual destes fatores pode ajudar na prevenção de problemas de saúde mental?",
+    "options": [
+      "Suporte social e familiar",
+      "Estresse constante",
+      "Falta de comunicação",
+      "Isolamento social"
+    ],
+    "correctAnswer": "Suporte social e familiar"
+  }
+]
