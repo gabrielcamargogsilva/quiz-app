@@ -1,50 +1,96 @@
-# Welcome to your Expo app 👋
+# 🏆 Quiz App - Gabriel Camargo Gonçalves Silva
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+> Status do Projeto: Em desenvolvimento 🚧
 
-## Get started
+---
 
-1. Install dependencies
+### 📑 Tabela de Conteúdos
+* [Descrição do Projeto](#descrição-do-projeto)
+* [Demonstração da Aplicação](#demonstração-da-aplicação)
+* [Funcionalidades](#-funcionalidades)
+* [Tecnologias Utilizadas](#️-tecnologias-utilizadas)
+* [Como Rodar o Projeto Localmente](#️-como-rodar-o-projeto-localmente)
+* [Funcionalidade Adicional](#-funcionalidade-adicional)
+* [Autor](#-autor)
 
-   ```bash
-   npm install
-   ```
+---
 
-2. Start the app
+### 📖 Descrição do Projeto
+<p align="center">
+Este é um aplicativo de Quiz multiplataforma desenvolvido em **React Native** com **Expo**.  
+O app conta com sistema de perguntas embaralhadas, feedback sonoro, timer regressivo, cálculo de pontuação, ranking com recorde salvo em **AsyncStorage** e uma tela inicial interativa.  
+É parte do meu aprendizado em desenvolvimento mobile.
+</p>
 
-   ```bash
-   npx expo start
-   ```
+---
 
-In the output, you'll find options to open the app in a
+### 🎥 Demonstração da Aplicação
+<p align="center">
+  <img src="assets/images/Aplicacao.mp4.gif" alt="Demonstração do App" width="300"/>
+</p>
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+### 🚀 Funcionalidades
 
-## Get a fresh project
+- **Quiz Interativo:** Perguntas embaralhadas a cada rodada.
+- **Feedback Sonoro:** Áudio de acerto (`correct.wav`) e erro (`incorrect.wav`).
+- **Timer Regressivo:** Cada questão tem tempo limitado (15 segundos).
+- **Placar e Recorde:** Pontuação salva no dispositivo usando `AsyncStorage`.
+- **Tela Inicial:** Botão para iniciar o quiz.
+- **Tela de Resultados:** Mostra desempenho, recorde e opções de jogar novamente ou voltar à Home.
+- **Funcionalidade Adicional:** *Embaralhamento de perguntas e persistência de High Score*.
 
-When you're ready, run:
+---
+
+### 🛠️ Tecnologias Utilizadas
+
+- **[React Native](https://reactnative.dev/)**
+- **[Expo](https://expo.dev/)**
+- **[TypeScript](https://www.typescriptlang.org/)**
+- **[AsyncStorage](https://react-native-async-storage.github.io/async-storage/)**
+- **[Expo AV (Áudio)](https://docs.expo.dev/versions/latest/sdk/av/)**
+
+---
+
+### ⚙️ Como Rodar o Projeto Localmente
 
 ```bash
-npm run reset-project
+# 1. Clone o repositório
+$ git clone https://github.com/gabrielcamargogsilva/quiz-app.git
+
+# 2. Acesse o diretório
+$ cd quiz-app
+
+# 3. Instale as dependências
+$ npm install
+# ou
+$ yarn install
+
+# 4. Inicie o servidor de desenvolvimento
+$ npm start
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Após executar `npm start`, pressione `w` para abrir no navegador ou escaneie o QR Code com o app **Expo Go** no celular.
 
-## Learn more
+---
 
-To learn more about developing your project with Expo, look at the following resources:
+## ✨ Funcionalidade Adicional: Ranking com High Score Persistente
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+### Descrição
+O aplicativo salva a maior pontuação já atingida pelo jogador no **AsyncStorage**, garantindo que o recorde não seja perdido ao fechar o app.
 
-## Join the community
+### Desafios e Aprendizados
+Para implementar essa funcionalidade, foi necessário aprender sobre **armazenamento local com AsyncStorage** e boas práticas de manipulação de estado no React Native, além do uso de efeitos (`useEffect`) para carregar e salvar dados.
 
-Join our community of developers creating universal apps.
+### Demonstração
+<p align="center">
+  <img src="assets/images/Demonstracao.png" alt="Tela de High Score" width="300"/>
+</p>
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+---
+
+### 👨‍💻 Autor
+
+Desenvolvido por **Gabriel Camargo Gonçalves Silva**.  
+Sob a orientação do **Prof. Rafael Ribas**.
